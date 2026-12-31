@@ -2,42 +2,42 @@
   "EURUSD=X_15m_S_202612311245": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "GBPUSD=X_15m_S_202612311245": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "GBPUSD=X_1h_S_202612301500": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "GBPUSD=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 5
+    "age": 6
   },
   "USDCHF=X_1h_D_202612301500": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "NZDUSD=X_1h_S_202612301500": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "USDCAD=X_1h_D_202612301500": {
     "approached": false,
     "mitigated": true,
-    "age": 5
+    "age": 6
   },
   "EURJPY=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 5
+    "age": 6
   },
   "EURGBP=X_5m_S_202612311550": {
     "approached": false,
@@ -47,41 +47,46 @@
   "GBPAUD=X_15m_S_202612311430": {
     "approached": true,
     "mitigated": true,
-    "age": 5
+    "age": 6
   },
   "GBPAUD=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 5
+    "age": 6
   },
   "ES=F_15m_S_202612310915": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "ETH-USD_15m_S_202612311430": {
     "approached": false,
     "mitigated": false,
-    "age": 5
+    "age": 6
   },
   "USDCHF=X_1h_D_202612311400": {
     "approached": false,
     "mitigated": false,
-    "age": 4
+    "age": 5
   },
   "GC=F_15m_D_202612310815": {
     "approached": false,
     "mitigated": false,
-    "age": 4
+    "age": 5
   },
   "NQ=F_1h_S_202612310900": {
     "approached": false,
     "mitigated": false,
-    "age": 4
+    "age": 5
   },
   "EURUSD=X_5m_D_202612311825": {
     "approached": false,
+    "mitigated": true,
+    "age": 3
+  },
+  "AUDUSD=X_5m_S_202612311930": {
+    "approached": false,
     "mitigated": false,
-    "age": 2
+    "age": 1
   }
 }
