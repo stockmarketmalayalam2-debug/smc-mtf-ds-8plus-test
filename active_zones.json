@@ -17,7 +17,7 @@
   "GBPUSD=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 19
+    "age": 20
   },
   "USDCHF=X_1h_D_202612301500": {
     "approached": false,
@@ -37,7 +37,7 @@
   "EURJPY=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 19
+    "age": 20
   },
   "EURGBP=X_5m_S_202612311550": {
     "approached": false,
@@ -52,7 +52,7 @@
   "GBPAUD=X_1h_D_202612310700": {
     "approached": false,
     "mitigated": true,
-    "age": 19
+    "age": 20
   },
   "ES=F_15m_S_202612310915": {
     "approached": false,
@@ -67,7 +67,7 @@
   "USDCHF=X_1h_D_202612311400": {
     "approached": false,
     "mitigated": false,
-    "age": 18
+    "age": 19
   },
   "GC=F_15m_D_202612310815": {
     "approached": false,
@@ -77,7 +77,7 @@
   "NQ=F_1h_S_202612310900": {
     "approached": false,
     "mitigated": false,
-    "age": 18
+    "age": 19
   },
   "EURUSD=X_5m_D_202612311825": {
     "approached": false,
@@ -122,7 +122,7 @@
   "EURGBP=X_5m_S_202612312150": {
     "approached": false,
     "mitigated": false,
-    "age": 9
+    "age": 10
   },
   "EURJPY=X_5m_S_202612312220": {
     "approached": false,
@@ -157,12 +157,12 @@
   "NZDUSD=X_15m_D_202701010215": {
     "approached": false,
     "mitigated": false,
-    "age": 3
+    "age": 4
   },
   "EURJPY=X_5m_D_202701010015": {
     "approached": false,
     "mitigated": false,
-    "age": 3
+    "age": 4
   },
   "AUDJPY=X_5m_D_202701010015": {
     "approached": false,
@@ -187,6 +187,11 @@
   "SBIN.NS_1h_D_202612311115": {
     "approached": false,
     "mitigated": true,
+    "age": 1
+  },
+  "BTC-USD_5m_D_202701010555": {
+    "approached": false,
+    "mitigated": false,
     "age": 1
   }
 }
